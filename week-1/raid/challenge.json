@@ -1,0 +1,36 @@
+{
+  "id": "castillo-oscuro-w23",
+  "week": 23,
+  "title": "La Raid del Castillo Oscuro",
+  "difficulty": "raid",
+  "xp_base": 150,
+  "tag": "Strings",
+  "languages": ["javascript", "python"],
+  "lore": "Las puertas del Castillo Oscuro están selladas con un palíndromo antiguo. El guardián acepta solo aquellas frases que se lean igual de izquierda a derecha que de derecha a izquierda. Espacios, comas y mayúsculas no importan — solo las letras y números del antiguo idioma.",
+  "description": "Determina si una cadena de caracteres es un palíndromo válido. Una frase es un palíndromo válido si, ignorando mayúsculas/minúsculas y caracteres no alfanuméricos, se lee igual de izquierda a derecha que de derecha a izquierda.",
+  "examples": [
+    {
+      "input": "s = \"A man, a plan, a canal: Panama\"",
+      "output": "true",
+      "explanation": "\"amanaplanacanalpanama\" es un palíndromo"
+    },
+    {
+      "input": "s = \"race a car\"",
+      "output": "false",
+      "explanation": "\"raceacar\" no es un palíndromo"
+    },
+    {
+      "input": "s = \" \"",
+      "output": "true",
+      "explanation": "Una cadena vacía o solo espacios es un palíndromo válido"
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 2 * 10^5",
+    "s solo contiene caracteres ASCII imprimibles"
+  ],
+  "function_signature": {
+    "javascript": "function isPalindrome(s) {\n  // Tu código acá\n}",
+    "python": "def is_palindrome(s: str) -> bool:\n    # Tu código acá\n    pass"
+  }
+}

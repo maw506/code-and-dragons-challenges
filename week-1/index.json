@@ -1,0 +1,6 @@
+{
+  "week": 1,
+  "active": true,
+  "ends_at": "2026-06-01T23:59:00Z",
+  "challenges": ["mision", "raid", "dungeon"]
+}
